@@ -15,7 +15,7 @@
  */
  
 /* ------------------------------------------------------------------ */
-/*  Biblioteca CS50 — não altere nada entre estas duas linhas      */
+/*  Biblioteca CS50 - não altere nada entre estas duas linhas      */
 /* ------------------------------------------------------------------ */
 
 #define _GNU_SOURCE

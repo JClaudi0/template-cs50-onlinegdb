@@ -1,6 +1,6 @@
 # Template CS50 para OnlineGDB
 
-Projeto escrito em **linguagem C** — modelo inicial do curso **CS50**.
+Projeto escrito em **linguagem C** - modelo inicial do curso **CS50**.
 
 ## O que é
 Um arquivo modelo ("esqueleto") para começar a programar em C no
